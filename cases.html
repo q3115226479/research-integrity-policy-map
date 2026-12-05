@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学术不端：十起官方通报案例</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%239C2E22'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23F1F2EC' font-family='serif'%3E案%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#16211E;--ink-2:#3E4A46;--ink-3:#6B7671;
+    --paper:#F1F2EC;--paper-2:#E7E9E1;--paper-3:#DDE0D6;--line:#C6CABF;
+    --red:#9C2E22;--blue:#1F3A5F;--green:#2F5D50;--brown:#7A6A4F;--slate:#4A5A66;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;font-size:15px;line-height:1.75;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px 72px;}
+  a{color:inherit;}
+  .topline{height:5px;background:var(--red);}
+
+  /* 顶部导航 */
+  .nav{border-bottom:1px solid var(--line);}
+  .nav .inner{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;gap:18px;align-items:center;font-size:12.5px;color:var(--ink-3);}
+  .nav a{text-decoration:none;color:var(--ink-2);border-bottom:1px solid transparent;padding-bottom:2px;}
+  .nav a:hover{border-color:var(--red);color:var(--red);}
+  .nav .current{color:var(--red);border-bottom:1px solid var(--red);}
+  .nav .sep{color:var(--line);}
+  .nav .inner{flex-wrap:wrap;}
+  .nav .edit-link{margin-left:auto;}
+
+  header{padding:38px 0 28px;border-bottom:1px solid var(--line);}
+  .kicker{font-size:12px;letter-spacing:.14em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+  .kicker .dot{width:5px;height:5px;background:var(--red);border-radius:50%;display:inline-block;}
+  h1{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+    font-size:clamp(27px,5vw,44px);line-height:1.3;font-weight:700;margin:18px 0 14px;max-width:16em;}
+  h1 em{font-style:normal;color:var(--red);}
+  .lede{max-width:46em;color:var(--ink-2);font-size:15.5px;margin:0;}
+
+  .basis{margin-top:26px;border-left:3px solid var(--red);padding:10px 0 10px 14px;font-size:13px;color:var(--ink-2);max-width:52em;}
+  .basis b{color:var(--ink);}
+
+  .composition{margin-top:30px;}
+  .comp-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--ink-3);margin-bottom:9px;}
+  .comp-head strong{color:var(--ink);font-size:13px;}
+  .bar{display:flex;height:34px;border:1px solid var(--ink);}
+  .bar > span{flex:var(--count) 1 0;min-width:0;display:flex;align-items:center;justify-content:center;font-size:12px;color:#F1F2EC;border-right:1px solid var(--paper);overflow:hidden;white-space:nowrap;}
+  .bar > span:last-child{border-right:0;}
+  .bar[hidden],.bar > span[hidden],.years[hidden]{display:none;}
+  .bar-count{display:none;}
+  .b1{background:var(--blue);}
+  .b2{background:var(--red);}
+  .b3{background:var(--green);}
+  .b4{background:var(--brown);}
+  .b5{background:var(--slate);}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:11px;font-size:12.5px;color:var(--ink-2);}
+  .legend i{width:9px;height:9px;display:inline-block;margin-right:7px;vertical-align:1px;}
+
+  section{padding-top:52px;}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--ink);padding-bottom:9px;margin-bottom:24px;}
+  .sec-head h2{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;font-size:21px;margin:0;font-weight:700;}
+  .sec-head .en{font-size:11.5px;color:var(--ink-3);letter-spacing:.08em;margin-left:auto;}
+  .note{font-size:12.5px;color:var(--ink-3);margin:-12px 0 22px;}
+
+  /* 案例卡片 */
+  .case{display:grid;grid-template-columns:76px 1fr;gap:0 18px;padding:20px 0 22px;border-bottom:1px solid var(--line);}
+  .case:first-of-type{border-top:1px solid var(--line);}
+  .case .yr{font-family:"Source Han Serif SC",serif;font-size:17px;color:var(--ink);line-height:1.4;padding-top:2px;}
+  .case .yr small{display:block;font-size:11.5px;color:var(--ink-3);font-family:"Microsoft YaHei",sans-serif;letter-spacing:.04em;margin-top:2px;}
+  .case h3{font-size:17px;margin:0 0 4px;font-weight:700;line-height:1.5;}
+  .case h3 .type{font-size:11px;font-weight:400;color:#F1F2EC;padding:1px 6px;margin-left:8px;vertical-align:2px;white-space:nowrap;}
+  .t-data .type{background:var(--blue);}
+  .t-review .type{background:var(--red);}
+  .t-trade .type{background:var(--green);}
+  .t-ethics .type{background:var(--brown);}
+  .t-inst .type{background:var(--slate);}
+  .case .who{font-size:12.5px;color:var(--ink-3);margin:0 0 10px;}
+  .case dl{margin:0;display:grid;grid-template-columns:64px 1fr;gap:6px 10px;}
+  .case dt{font-size:12px;color:var(--ink-3);letter-spacing:.04em;padding-top:2px;}
+  .case dd{margin:0;overflow-wrap:anywhere;white-space:pre-line;font-size:13.5px;color:var(--ink-2);line-height:1.75;}
+  .case dd strong{color:var(--ink);font-weight:600;}
+  .case .src{font-size:12px;color:var(--ink-3);}
+  .case .src a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);}
+  .case .src a:hover{color:var(--red);border-color:var(--red);}
+
+  /* 年度分布 */
+  .years{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:12px;}
+  .yr-cell{background:var(--paper);padding:14px 12px 10px;}
+  .yr-cell .v{font-family:"Source Han Serif SC",serif;font-size:24px;line-height:1;}
+  .yr-cell .l{font-size:11.5px;color:var(--ink-3);margin-top:6px;}
+  .yr-cell .track{height:6px;background:var(--paper-3);margin-top:10px;position:relative;}
+  .yr-cell .fill{position:absolute;left:0;top:0;bottom:0;background:var(--red);}
+  .years-note{font-size:12px;color:var(--ink-3);margin:0 0 6px;}
+
+  /* 判断 */
+  .judge{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .judge > div{background:var(--paper);padding:20px 18px;}
+  .judge h3{font-family:"Source Han Serif SC",serif;font-size:16px;margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--line);font-weight:700;}
+  .judge p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.8;}
+
+  .sources{font-size:12px;color:var(--ink-3);line-height:1.9;}
+  .sources a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);word-break:break-all;}
+  .sources a:hover{color:var(--red);border-color:var(--red);}
+  footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+
+  @media (max-width:820px){
+    .judge{grid-template-columns:1fr;}
+    .years{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .bar-name{display:none;}
+    .bar-count{display:inline;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px 54px;}
+    header{padding:28px 0 22px;}
+    .nav .inner{padding:9px 16px;gap:12px;font-size:12px;}
+    .bar{height:30px;}
+    .case{grid-template-columns:1fr;gap:6px;padding:18px 0 20px;}
+    .case .yr{display:flex;align-items:baseline;gap:8px;font-size:15px;}
+    .case .yr small{margin:0;}
+    .case dl{grid-template-columns:1fr;gap:2px;}
+    .case dt{margin-top:6px;}
+    .case h3{font-size:16px;}
+    .sec-head .en{display:none;}
+    .sources a{display:inline-block;padding:2px 0;}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+
+<div class="nav">
+  <div class="inner">
+    <a href="./">政策文件图谱</a>
+    <span class="sep">/</span>
+    <span class="current" aria-current="page">学术不端案例</span>
+    <a class="edit-link" href="cases-edit.html">内容编辑</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <header>
+    <div class="kicker">
+      <span class="dot"></span>
+      <span>官方通报案例</span>
+      <span data-case-total>10 起</span>
+      <span data-case-range>2014 — 2026</span>
+    </div>
+    <h1>被官方认定的学术不端：<br><em>十起可以查证的案例</em></h1>
+    <p class="lede">不写传闻，只收有正式调查结论的案件。每一起来源于科技部、国家自然科学基金委员会的通报，或最高人民法院、央视、光明网等权威渠道，并在卡片底部给出原文链接。</p>
+
+    <div class="basis">
+      <b>收录口径</b>：只收录已作出正式调查结论并公开通报的案件；同一案件涉及多个责任人的，只取通报中的主要当事人；对个人的表述沿用通报原文，不作性质上的延伸推断。
+    </div>
+
+    <div class="composition">
+      <div class="comp-head"><strong>案件类型构成</strong><span>单位：起</span></div>
+      <div class="bar" role="img" aria-label="案件类型：数据与图片造假3起、评审请托2起、论文买卖与代投2起、伦理违法1起、申报与机构责任2起">
+        <span class="b1" style="--count:3"><span class="bar-name">数据与图片造假 3</span><span class="bar-count">3</span></span>
+        <span class="b2" style="--count:2"><span class="bar-name">评审请托 2</span><span class="bar-count">2</span></span>
+        <span class="b3" style="--count:2"><span class="bar-name">买卖代投 2</span><span class="bar-count">2</span></span>
+        <span class="b4" style="--count:1"><span class="bar-name">伦理 1</span><span class="bar-count">1</span></span>
+        <span class="b5" style="--count:2"><span class="bar-name">申报与机构 2</span><span class="bar-count">2</span></span>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--blue)"></i>数据与图片造假 <span class="legend-count">3 起</span></span>
+        <span><i style="background:var(--red)"></i>评审请托 <span class="legend-count">2 起</span></span>
+        <span><i style="background:var(--green)"></i>论文买卖与代投 <span class="legend-count">2 起</span></span>
+        <span><i style="background:var(--brown)"></i>伦理违法 <span class="legend-count">1 起</span></span>
+        <span><i style="background:var(--slate)"></i>申报材料与机构责任 <span class="legend-count">2 起</span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 案例 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>一、案件档案</h2>
+      <span class="en">CASE FILES</span>
+    </div>
+    <p class="note">按时间倒序。每起案件的“认定事实”与“处理结果”均为通报原文的归纳。</p>
+
+    <article class="case t-inst">
+      <div class="yr">2026<small>08 月</small></div>
+      <div>
+        <h3>上海市精神卫生中心：课题管理失职<span class="type">机构责任</span></h3>
+        <p class="who">国家科技重大专项“脑科学与类脑研究”专项督查</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>在专项督查期间未切实履行法人主体责任，对课题的管理与监督失职，导致部分课题参与单位未按督查要求提交财务资料。</dd>
+          <dt>处理结果</dt>
+          <dd>给予<strong>警告</strong>，责令限期整改，并<strong>通报批评</strong>。</dd>
+          <dt>来源</dt>
+          <dd class="src">国家自然科学基金委员会《案件通报（2026 年第 2 批）》 · <a href="https://www.nsfc.gov.cn/p1/2812/2816/141045.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-inst">
+      <div class="yr">2026<small>01 月</small></div>
+      <div>
+        <h3>甘肃某医院杜鹏：申请材料多处造假<span class="type">申报造假</span></h3>
+        <p class="who">2025 年国家自然科学基金项目申请</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>存在违规重复申请、擅自将他人列为项目参与人员、冒他人名义申请项目、提供<strong>虚假伦理审批件</strong>等问题。</dd>
+          <dt>处理结果</dt>
+          <dd>撤销相关项目申请（未获资助），取消国家自然科学基金项目申请和参与申请资格 <strong>5 年</strong>。</dd>
+          <dt>来源</dt>
+          <dd class="src">国家自然科学基金委员会《案件通报（2026 年第 1 批）》 · <a href="https://www.nsfc.gov.cn/p1/2812/2816/99722.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-data">
+      <div class="yr">2024<small>02 / 10 月</small></div>
+      <div>
+        <h3>华中农业大学黄飞若：伪造、篡改实验数据与图片<span class="type">数据造假</span></h3>
+        <p class="who">10 篇论文被认定存在问题，源于 11 名学生实名举报</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>学校通报认定，其作为通讯作者发表的 10 篇论文存在<strong>伪造、篡改实验数据和图片</strong>，2 篇论文不当署名，1 项科研项目申请书和 1 项结题报告使用了存在学术不端问题的论文。基金委进一步认定：7 篇论文数据与原始数据不符、1 篇伪造数据、1 篇图片使用混乱、1 篇重复发表。</dd>
+          <dt>处理结果</dt>
+          <dd>撤销校内一切职务、<strong>解除聘用合同</strong>，报请撤销教师资格、撤稿撤项；基金委撤销其 2 个基金项目、<strong>追回已拨资金</strong>，取消申请资格 5 年（至 2029 年 3 月）。</dd>
+          <dt>来源</dt>
+          <dd class="src">光明网 2024-02-06 · <a href="https://m.gmw.cn/2024-02/06/content_1303654839.htm" target="_blank" rel="noopener">学校通报</a>；央视网 2024-10-15 · <a href="https://news.cctv.com/2024/10/15/ARTIcqmnuh1nEv6hqUfZ8C2z241015.shtml" target="_blank" rel="noopener">报道</a>；基金委 · <a href="https://www.nsfc.gov.cn/p1/2812/2816/71093.html" target="_blank" rel="noopener">处理通报</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-review">
+      <div class="yr">2024<small>10 月</small></div>
+      <div>
+        <h3>陕西某高校刘建妮：评审请托并泄露评审信息<span class="type">评审请托</span></h3>
+        <p class="who">2021 年重点项目、面青地项目评审</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>在重点项目通讯评审中通过邮件等方式向多位可能的专家请托，答辩前打探评审专家信息并请托，向两名评审专家发送希望答辩时对方提的问题，违规获取会议评审投票结果后又向他人泄露；在面青地项目评审中泄露自己的评审专家身份、为申请人提供帮助并泄露评审信息。全成、程海接受请托并泄露专家身份与评审结果。</dd>
+          <dt>处理结果</dt>
+          <dd>撤销其基金项目、<strong>追回已拨资金</strong>，取消申请资格 3 年、评审专家资格 5 年，通报批评；全成、程海各取消评审专家资格 3 年、申请资格 2 年。</dd>
+          <dt>来源</dt>
+          <dd class="src">国家自然科学基金委员会《2024 年不端行为案件处理结果通报（第二批次）》 · <a href="https://www.nsfc.gov.cn/p1/2812/2816/71093.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-trade">
+      <div class="yr">2024<small>10 月</small></div>
+      <div>
+        <h3>河南某高校张凤妍、王帅：购买数据与图片混用<span class="type">买卖数据</span></h3>
+        <p class="who">2 篇论文被认定存在问题</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>论文 1 存在<strong>购买数据</strong>的问题，第一作者王帅、通讯作者张凤妍等负责；论文 2 存在图片使用混乱的问题。张凤妍还将两篇论文列入基金项目进展报告。</dd>
+          <dt>处理结果</dt>
+          <dd>撤销其基金项目、追回已拨资金，取消申请资格 <strong>5 年</strong>，通报批评；王帅取消申请资格 5 年。</dd>
+          <dt>来源</dt>
+          <dd class="src">国家自然科学基金委员会《2024 年不端行为案件处理结果通报（第二批次）》 · <a href="https://www.nsfc.gov.cn/p1/2812/2816/71093.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-review">
+      <div class="yr">2024<small>07 月</small></div>
+      <div>
+        <h3>孙倍成：国家重点研发计划项目评审“打招呼”<span class="type">评审请托</span></h3>
+        <p class="who">南京大学医学院附属鼓楼医院，2021 年项目申报</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>通过打电话、发信息等方式搜集、分析潜在评审专家信息并实施请托、“打招呼”；4 名评审专家接到请托后未按规定报告、未主动申请回避；东南大学赵远锦为其请托提供协助，并在核查中泄露调查情况、妨碍调查。</dd>
+          <dt>处理结果</dt>
+          <dd>终止该项目评审程序、未获资助；禁止孙倍成 <strong>7 年</strong>、赵远锦 5 年、4 名评审专家 3 年内承担或参与财政性资金支持的科学技术活动，均<strong>记入科研诚信严重失信行为数据库</strong>。</dd>
+          <dt>来源</dt>
+          <dd class="src">科技部 2024-07-19 通报 · <a href="https://most.gov.cn/kjbgz/202407/t20240719_191338.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-data">
+      <div class="yr">2021<small>12 月</small></div>
+      <div>
+        <h3>科技部集中通报：一批论文造假案件的处理规模<span class="type">数据造假</span></h3>
+        <p class="who">依据《科研诚信案件调查处理规则（试行）》查处</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>对相关责任人作出撤销学位、职称和荣誉称号，取消申报项目资格，追回奖励奖金等处理。其中撤销学位 9 人、撤销职称 20 人、取消一定年限晋升职务职称资格 156 人。</dd>
+          <dt>处理结果</dt>
+          <dd>追回奖励奖金、撤销荣誉称号 42 人，<strong>合计追回奖金 46 万余元</strong>。</dd>
+          <dt>来源</dt>
+          <dd class="src">科技部 2021-12-01《关于近期查处的论文造假有关情况的通报》 · <a href="https://www.most.gov.cn/zxgz/kycxjs/kycxgzdt/202112/t20211201_178285.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-ethics">
+      <div class="yr">2019<small>12 月</small></div>
+      <div>
+        <h3>贺建奎：“基因编辑婴儿”案<span class="type">伦理违法</span></h3>
+        <p class="who">南方科技大学原副教授，2018 年 11 月事件披露</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>2016 年以来，为获取商业利益，与医疗机构人员共同实施以生殖为目的的人类胚胎基因编辑和生殖医疗活动，<strong>未取得医生执业资格</strong>，相关活动违反国家有关规定和伦理规范。</dd>
+          <dt>处理结果</dt>
+          <dd>2019 年 12 月 30 日，深圳市南山区人民法院一审以<strong>非法行医罪</strong>判处贺建奎有期徒刑 3 年，并处罚金 300 万元；同案张仁礼、覃金洲分别被追究刑事责任。</dd>
+          <dt>来源</dt>
+          <dd class="src">最高人民法院网转央视新闻 2019-12-30 · <a href="https://www.court.gov.cn/zixun/xiangqing/213381.html" target="_blank" rel="noopener">原文</a>；央视网 · <a href="https://news.cctv.com/2019/12/30/ARTI1G4z8IlDGxhxCUUF2Taw191230.shtml" target="_blank" rel="noopener">报道</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-trade">
+      <div class="yr">2017<small>04 / 07 月</small></div>
+      <div>
+        <h3>《肿瘤生物学》107 篇论文集中撤稿：第三方代投与虚假同行评议<span class="type">买卖代投</span></h3>
+        <p class="who">施普林格·自然旗下期刊，作者绝大多数来自中国</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>2017 年 4 月，施普林格·自然集中撤销《肿瘤生物学》107 篇论文，涉及虚假同行评议、第三方代写代投等问题。科技部牵头组织调查，并在 7 月召开新闻通气会通报处理情况。</dd>
+          <dt>处理结果</dt>
+          <dd>暂停 21 名涉事作者参加的 20 个国家科技计划项目（课题）立项程序；自然科学基金会对将撤稿论文作为研究基础列入申请书的 51 个项目作出处理。</dd>
+          <dt>来源</dt>
+          <dd class="src">科技部 2017-07-27 新闻通气会 · <a href="https://www.most.gov.cn/kjbgz/201707/t20170727_134289.html" target="_blank" rel="noopener">原文</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case t-data">
+      <div class="yr">2014<small>01 — 12 月</small></div>
+      <div>
+        <h3>小保方晴子：STAP 细胞论文撤稿<span class="type">数据造假</span></h3>
+        <p class="who">日本理化学研究所（RIKEN）发育生物学中心</p>
+        <dl>
+          <dt>认定事实</dt>
+          <dd>2014 年 1 月在《自然》发表两篇论文，宣称通过弱酸刺激即可让普通体细胞“重编程”为多能干细胞。RIKEN 内部调查认定主要研究者存在<strong>图像操纵</strong>；验证实验未能重现该现象。</dd>
+          <dt>处理结果</dt>
+          <dd>两篇论文于 2014 年 7 月<strong>撤稿</strong>；同年 12 月验证实验宣告失败，小保方晴子辞职。</dd>
+          <dt>来源</dt>
+          <dd class="src">Nature 撤稿声明 2014-07-02 · <a href="https://www.nature.com/articles/nature13599" target="_blank" rel="noopener">原文</a>；Nature 新闻 2014-12 · <a href="https://www.nature.com/articles/nature.2014.16631.pdf" target="_blank" rel="noopener">报道</a></dd>
+        </dl>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== 年度分布 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>二、时间上的分布</h2>
+      <span class="en">BY YEAR</span>
+    </div>
+    <p class="years-note">按上表 <span data-year-total>10</span> 起案件的通报年份统计。<span data-year-comment>2024 年最集中，与当年科技部、基金委连续多批通报有关。</span></p>
+    <div class="years">
+      <div class="yr-cell"><div class="v">1</div><div class="l">2014</div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+      <div class="yr-cell"><div class="v">1</div><div class="l">2017</div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+      <div class="yr-cell"><div class="v">1</div><div class="l">2019</div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+      <div class="yr-cell"><div class="v">1</div><div class="l">2021</div><div class="track"><div class="fill" style="width:25%"></div></div></div>
+      <div class="yr-cell"><div class="v">4</div><div class="l">2024</div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+      <div class="yr-cell"><div class="v">2</div><div class="l">2026</div><div class="track"><div class="fill" style="width:50%"></div></div></div>
+    </div>
+  </section>
+
+  <!-- ===== 判断 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>三、从这十起案件能看出什么</h2>
+      <span class="en">PATTERNS</span>
+    </div>
+    <div class="judge">
+      <div>
+        <h3>查处重心从“论文”移向“评审”</h3>
+        <p>早期通报集中在论文本身——数据、图片、代写代投。2024 年以后，评审请托、打招呼成为独立案由，处理对象从申请人扩展到评审专家、协助请托者和第三方机构。这意味着“不造假”已不够，评审环节的回避与报告义务同样会被追责。</p>
+      </div>
+      <div>
+        <h3>单位开始被单独追责</h3>
+        <p>2026 年上海市精神卫生中心案，处理对象是机构而非个人，理由是未履行法人主体责任、管理监督失职。对高校、医院和科研院所而言，科研诚信不再只是“管好个人”，而是要有可核查的制度、台账与调查能力。</p>
+      </div>
+      <div>
+        <h3>后果不止于学术圈</h3>
+        <p>十起案件里出现了三类叠加后果：资格类（取消申请、评审资格，最长 7 年乃至永久）、经济类（追回已拨资金、追回奖金）、法律类（非法行医罪判刑）。同一起案件往往同时触发学校处分、基金委处理和司法程序。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 来源 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>四、原始出处</h2>
+      <span class="en">SOURCES</span>
+    </div>
+    <p class="note">全部为政府网站、司法机关网站、权威媒体或期刊原文，可直接核对。</p>
+    <div class="sources">
+      <p>基金委 · 案件通报（2026 年第 2 批）：<a href="https://www.nsfc.gov.cn/p1/2812/2816/141045.html" target="_blank" rel="noopener">nsfc.gov.cn</a></p>
+      <p>基金委 · 案件通报（2026 年第 1 批）：<a href="https://www.nsfc.gov.cn/p1/2812/2816/99722.html" target="_blank" rel="noopener">nsfc.gov.cn</a></p>
+      <p>基金委 · 2024 年不端行为案件处理结果通报（第二批次）：<a href="https://www.nsfc.gov.cn/p1/2812/2816/71093.html" target="_blank" rel="noopener">nsfc.gov.cn</a></p>
+      <p>科技部 · 国家重点研发计划项目评审请托问题处理通报：<a href="https://most.gov.cn/kjbgz/202407/t20240719_191338.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>科技部 · 近期查处的论文造假有关情况通报：<a href="https://www.most.gov.cn/zxgz/kycxjs/kycxgzdt/202112/t20211201_178285.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>科技部 · 学术期刊集中撤稿事件调查处理新闻通气会：<a href="https://www.most.gov.cn/kjbgz/201707/t20170727_134289.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>最高人民法院 · “基因编辑婴儿案”一审宣判：<a href="https://www.court.gov.cn/zixun/xiangqing/213381.html" target="_blank" rel="noopener">court.gov.cn</a></p>
+      <p>光明网 · 华中农业大学通报：<a href="https://m.gmw.cn/2024-02/06/content_1303654839.htm" target="_blank" rel="noopener">gmw.cn</a></p>
+      <p>Nature · STAP 论文撤稿声明：<a href="https://www.nature.com/articles/nature13599" target="_blank" rel="noopener">nature.com</a></p>
+    </div>
+    <footer>
+      <span>案例整理截至 2026 年 12 月，仅依据已公开的正式调查结论。</span>
+      <span>10 起 · 5 类</span>
+      <a href="cases-edit.html">内容编辑</a>
+    </footer>
+  </section>
+</div>
+</body>
+</html>

@@ -7,6 +7,8 @@ const notice = $(document, '#notice');
 const preview = $(document, '#preview');
 const previewButton = $(document, '#preview-button');
 const downloadButton = $(document, '#download');
+const isCases = document.body.dataset.editor === 'cases';
+const pageFile = isCases ? 'cases.html' : 'index.html';
 const categories = [
   { label: '战略纲领层', short: '战略纲领', key: 's' },
   { label: '法律层', short: '法律层', key: 'l' },
@@ -322,7 +324,8 @@ function exportPage() {
     status('请先补齐必填项或更正链接。', true);
     return null;
   }
-  updateCounts();
+  if (isCases) updateCaseCounts();
+  else updateCounts();
   return '<!DOCTYPE html>\n' + page.documentElement.outerHTML + '\n';
 }
 
@@ -345,13 +348,13 @@ downloadButton.addEventListener('click', () => {
   const html = exportPage();
   if (!html) return;
   const url = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
-  const link = el('a', { href: url, download: 'index.html' });
+  const link = el('a', { href: url, download: pageFile });
   document.body.append(link);
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 30000);
   dirty = false;
-  status('已准备下载 index.html。上传并提交后，修改会更新到公开网页。');
+  status('已准备下载 ' + pageFile + '。上传并提交后，修改会更新到公开网页。');
 });
 
 form.addEventListener('input', () => { dirty = true; });
@@ -364,12 +367,15 @@ window.addEventListener('beforeunload', event => {
 
 async function load() {
   try {
-    const response = await fetch('index.html', { cache: 'no-store' });
+    const response = await fetch(pageFile, { cache: 'no-store' });
     if (!response.ok) throw new Error();
     page = new DOMParser().parseFromString(await response.text(), 'text/html');
-    overview();
-    timeline();
-    documents();
+    if (isCases) buildCaseFields();
+    else {
+      overview();
+      timeline();
+      documents();
+    }
     takeaways();
     sources();
     previewButton.disabled = false;
