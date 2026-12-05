@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科技界与学术界丰富问题的真实案例：被官媒点名的八类生态问题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231F3A5F'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23F1F2EC' font-family='serif'%3E问%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#16211E;--ink-2:#3E4A46;--ink-3:#6B7671;
+    --paper:#F1F2EC;--paper-2:#E7E9E1;--paper-3:#DDE0D6;--line:#C6CABF;
+    --red:#9C2E22;--blue:#1F3A5F;--green:#2F5D50;--brown:#7A6A4F;--slate:#4A5A66;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;font-size:15px;line-height:1.75;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px 72px;}
+  a{color:inherit;}
+  .topline{height:5px;background:var(--blue);}
+
+  .nav{border-bottom:1px solid var(--line);}
+  .nav .inner{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;gap:16px;align-items:center;font-size:12.5px;color:var(--ink-3);flex-wrap:wrap;}
+  .nav a{text-decoration:none;color:var(--ink-2);border-bottom:1px solid transparent;padding-bottom:2px;}
+  .nav a:hover{border-color:var(--red);color:var(--red);}
+  .nav .current{color:var(--blue);border-bottom:1px solid var(--blue);}
+  .nav .sep{color:var(--line);}
+
+  header{padding:38px 0 28px;border-bottom:1px solid var(--line);}
+  .kicker{font-size:12px;letter-spacing:.14em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+  .kicker .dot{width:5px;height:5px;background:var(--blue);border-radius:50%;display:inline-block;}
+  h1{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+    font-size:clamp(27px,5vw,44px);line-height:1.3;font-weight:700;margin:18px 0 14px;max-width:16em;}
+  h1 em{font-style:normal;color:var(--blue);}
+  .lede{max-width:46em;color:var(--ink-2);font-size:15.5px;margin:0;}
+  .subtitle{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+    font-size:clamp(16px,2.6vw,21px);font-weight:600;color:var(--ink-2);margin:-4px 0 16px;
+    letter-spacing:.02em;border-left:3px solid var(--red);padding-left:11px;}
+  .basis{margin-top:26px;border-left:3px solid var(--blue);padding:10px 0 10px 14px;font-size:13px;color:var(--ink-2);max-width:52em;}
+  .basis b{color:var(--ink);}
+
+  section{padding-top:52px;}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--ink);padding-bottom:9px;margin-bottom:22px;}
+  .sec-head h2{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;font-size:21px;margin:0;font-weight:700;}
+  .sec-head .en{font-size:11.5px;color:var(--ink-3);letter-spacing:.08em;margin-left:auto;}
+  .note{font-size:12.5px;color:var(--ink-3);margin:-10px 0 20px;}
+
+  /* 科研链条 */
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--ink);}
+  .stage{border-right:1px solid var(--line);padding:0 0 14px;background:var(--paper);display:flex;flex-direction:column;}
+  .stage:last-child{border-right:0;}
+  .stage .bar{height:5px;margin-bottom:12px;}
+  .s1 .bar{background:var(--blue);} .s2 .bar{background:var(--green);}
+  .s3 .bar{background:var(--red);} .s4 .bar{background:var(--brown);} .s5 .bar{background:var(--slate);}
+  .stage .name{font-size:13px;font-weight:700;padding:0 14px;margin-bottom:2px;}
+  .stage .sub{font-size:11.5px;color:var(--ink-3);padding:0 14px;margin-bottom:10px;}
+  .stage ul{list-style:none;margin:0;padding:0 14px;font-size:12.5px;color:var(--ink-2);line-height:1.65;}
+  .stage li{padding:5px 0;border-top:1px dashed var(--line);display:flex;gap:6px;}
+  .stage li:first-child{border-top:0;}
+  .stage li i{font-style:normal;color:var(--blue);font-size:11px;padding-top:1px;}
+  .flow-note{font-size:12px;color:var(--ink-3);margin:10px 0 0;}
+
+  /* 问题卡 */
+  .pcard{border-top:1px solid var(--ink);padding:22px 0 24px;display:grid;grid-template-columns:112px 1fr;gap:0 20px;}
+  .pcard:last-of-type{border-bottom:1px solid var(--ink);}
+  .pcard .meta{padding-top:2px;}
+  .pcard .stage-tag{display:inline-block;font-size:11px;color:#F1F2EC;padding:2px 7px;margin-bottom:8px;}
+  .t1 .stage-tag{background:var(--blue);} .t2 .stage-tag{background:var(--green);}
+  .t3 .stage-tag{background:var(--red);} .t4 .stage-tag{background:var(--brown);}
+  .t5 .stage-tag{background:var(--slate);}
+  .pcard .no{font-family:"Source Han Serif SC",serif;font-size:28px;color:var(--paper-3);line-height:1;}
+  .pcard h3{font-size:18px;margin:0 0 8px;font-weight:700;line-height:1.5;}
+  .pcard .manifest{font-size:13.5px;color:var(--ink-2);margin:0 0 12px;}
+  .pcard .evi{background:var(--paper-2);border-left:2px solid var(--ink);padding:12px 14px;margin:0 0 12px;font-size:13px;color:var(--ink-2);}
+  .pcard .evi b{color:var(--ink);}
+  .pcard .evi .src{display:block;margin-top:6px;font-size:11.5px;color:var(--ink-3);}
+  .pcard .evi a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);}
+  .pcard .evi a:hover{color:var(--red);border-color:var(--red);}
+  .pcard .fix{font-size:13px;color:var(--ink-2);margin:0;}
+  .pcard .fix span{font-size:11.5px;color:#F1F2EC;background:var(--ink-3);padding:1px 6px;margin-right:7px;vertical-align:1px;}
+
+  .judge{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .judge > div{background:var(--paper);padding:20px 18px;}
+  .judge h3{font-family:"Source Han Serif SC",serif;font-size:16px;margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--line);font-weight:700;}
+  .judge p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.8;}
+
+  .sources{font-size:12px;color:var(--ink-3);line-height:1.9;}
+  .sources a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);word-break:break-all;}
+  .sources a:hover{color:var(--red);border-color:var(--red);}
+  footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+
+  @media (max-width:820px){
+    .flow{grid-template-columns:1fr 1fr;border-bottom:0;}
+    .stage{border-bottom:1px solid var(--line);}
+    .stage:nth-child(2n){border-right:0;}
+    .judge{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px 54px;}
+    header{padding:28px 0 22px;}
+    .nav .inner{padding:9px 16px;gap:10px;font-size:12px;}
+    .flow{grid-template-columns:1fr;}
+    .stage{border-right:0 !important;}
+    .pcard{grid-template-columns:1fr;gap:8px;padding:18px 0 20px;}
+    .pcard .meta{display:flex;align-items:center;gap:10px;}
+    .pcard .stage-tag{margin:0;}
+    .pcard h3{font-size:16.5px;}
+    .sec-head .en{display:none;}
+    .sources a{display:inline-block;padding:2px 0;}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+
+<div class="nav">
+  <div class="inner">
+    <a href="./">政策文件图谱</a>
+    <span class="sep">/</span>
+    <a href="cases.html">学术不端案例</a>
+    <span class="sep">/</span>
+    <span class="current" aria-current="page">科研生态问题</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <header>
+    <div class="kicker">
+      <span class="dot"></span>
+      <span>官媒调查 · 审计与部门公开材料</span>
+      <span>2021—2026</span>
+    </div>
+    <h1>科技界与学术界<br><em>丰富问题的真实案例</em></h1>
+    <p class="subtitle">被官媒点名的八类生态问题</p>
+    <p class="lede">上一页讲的是被查处的个人。这一页讲更难改的东西——评价指挥棒、经费使用、论文生意、青年教师处境。材料全部来自新华社、央视、半月谈、中国青年报等媒体的公开调查，以及审计署、教育部的公开文件与通报。</p>
+
+    <div class="basis">
+      <b>与上一页的区别</b>：学术不端是“谁违反了规则”，生态问题是“规则本身把行为推向了哪里”。前者靠查处，后者靠制度改革；两者在现实里互为因果。
+    </div>
+  </header>
+
+  <!-- ===== 链条 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>一、问题分布在哪几个环节</h2>
+      <span class="en">WHERE IT BREAKS</span>
+    </div>
+    <p class="note">把科研活动拆成五段，八类问题各自落在链条的某一处。</p>
+    <div class="flow">
+      <div class="stage s1">
+        <div class="bar"></div>
+        <div class="name">选题与立项</div>
+        <div class="sub">问题 1 类</div>
+        <ul>
+          <li><i>01</i><span>跟风凑数的“伪研究”</span></li>
+        </ul>
+      </div>
+      <div class="stage s2">
+        <div class="bar"></div>
+        <div class="name">实施与经费</div>
+        <div class="sub">问题 1 类</div>
+        <ul>
+          <li><i>02</i><span>套取挪用、验收流于形式</span></li>
+        </ul>
+      </div>
+      <div class="stage s3">
+        <div class="bar"></div>
+        <div class="name">成果与署名</div>
+        <div class="sub">问题 2 类</div>
+        <ul>
+          <li><i>03</i><span>论文工厂与代写代发</span></li>
+          <li><i>04</i><span>挂名学术、署名交易</span></li>
+        </ul>
+      </div>
+      <div class="stage s4">
+        <div class="bar"></div>
+        <div class="name">评审与评价</div>
+        <div class="sub">问题 2 类</div>
+        <ul>
+          <li><i>05</i><span>“唯论文”与“帽子”捆绑</span></li>
+          <li><i>06</i><span>表格与材料负担</span></li>
+        </ul>
+      </div>
+      <div class="stage s5">
+        <div class="bar"></div>
+        <div class="name">人才与培养</div>
+        <div class="sub">问题 2 类</div>
+        <ul>
+          <li><i>07</i><span>“非升即走”的考核压力</span></li>
+          <li><i>08</i><span>导师权力与培养失守</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="flow-note">注：实际问题是相互传导的，这里按主要发生环节归类。</p>
+  </section>
+
+  <!-- ===== 问题卡 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>二、八类问题的证据</h2>
+      <span class="en">EVIDENCE</span>
+    </div>
+    <p class="note">每张卡片给出：问题表现、可核对的报道或文件数据、已出台的治理动作。</p>
+
+    <article class="pcard t1">
+      <div class="meta">
+        <span class="stage-tag">选题与立项</span>
+        <div class="no">01</div>
+      </div>
+      <div>
+        <h3>“伪研究”：为考评而写，符合形式却没有价值</h3>
+        <p class="manifest">概念空洞叠加、研究范围模糊、问题指向不明、盲目追逐热点。远看符合学术规范，近看没有实际价值。</p>
+        <div class="evi">
+          新华社旗下媒体调查指出，部分研究者把“规范”异化为“精致形式主义”，产出跟风凑数、应付考评的成果；学术刊物为保住版面与引用，也在其中起推波助澜的作用。
+          <span class="src">新华网 2025-12-29《谁在助长“伪研究”？》 · <a href="https://app.xinhuanet.com/news/article.html?articleId=b2e04bc01b2ee9a70ca093014ab55dc5" target="_blank" rel="noopener">原文</a></span>
+        </div>
+        <p class="fix"><span>治理</span>推行代表作制度与分类评价，减少以数量、热点为导向的考核权重。</p>
+      </div>
+    </article>
+
+    <article class="pcard t2">
+      <div class="meta">
+        <span class="stage-tag">实施与经费</span>
+        <div class="no">02</div>
+      </div>
+      <div>
+        <h3>经费套取与“验收走过场”</h3>
+        <p class="manifest">以虚假合同、虚报任务量套取资金；项目验收通过率虚高；甚至出现成果发表时间早于项目开始时间的反常情形。</p>
+        <div class="evi">
+          审计署《2022 年度中央预算执行和其他财政收支审计工作报告》披露：两类计划的部分项目存在成果发表时间早于项目开始时间的问题；<b>649 个已验收项目通过率 96.5%，抽查其中 135 个，发现 34 个未完成全部任务</b>；<b>15 家项目单位以虚假合同、虚报任务量或投资额等方式骗取套取 1.39 亿元</b>。
+          <span class="src">国务院审计工作报告（中国人大网 2023-06-28） · <a href="http://www.npc.gov.cn/c2/c30834/202306/t20230628_430337.html" target="_blank" rel="noopener">原文</a></span>
+        </div>
+        <p class="fix"><span>治理</span>科研经费包干制、负面清单管理，审计结果与科研诚信数据库联动。</p>
+      </div>
+    </article>
+
+    <article class="pcard t3">
+      <div class="meta">
+        <span class="stage-tag">成果与署名</span>
+        <div class="no">03</div>
+      </div>
+      <div>
+        <h3>论文工厂：代写代发已经产业化</h3>
+        <p class="manifest">从选题、写作、查重到投稿“一条龙”，按期刊等级明码标价；部分机构宣称与期刊有“独家发刊资源”，非关系稿不录用。</p>
+        <div class="evi">
+          2025 年 10 月央视《财经调查》记者卧底论文代写机构：对方宣称可运作的维普电子期刊超过 20 个，并称“非关系稿期刊不会录用”；2022 年 1 月新华社调查显示，代写代发价格从数千元到数万元不等；2021 年“熟蛋孵小鸡”论文事件更牵出<strong>一年发文约 1.5 万篇</strong>的论文工厂链条。
+          <span class="src">央视网 2025-10-13 / 2025-10-15 · <a href="https://news.cctv.cn/2025/10/13/ARTI6ZcH6rhMDoBZ6mX6dpDn251013.shtml" target="_blank" rel="noopener">调查一</a>、<a href="https://news.cctv.com/2025/10/15/ARTI0ECEQ3YbFFmloMQPkT4v251015.shtml" target="_blank" rel="noopener">卧底报道</a>；新华网 2022-01-11 · <a href="http://www.news.cn/2022-01/11/c_1128252814.htm" target="_blank" rel="noopener">原文</a></span>
+        </div>
+        <p class="fix"><span>治理</span>2026 年施行的部令第 24 号，把“买卖论文及实验数据、代写代投服务”明确列为违规情形。</p>
+      </div>
+    </article>
+
+    <article class="pcard t3">
+      <div class="meta">
+        <span class="stage-tag">成果与署名</span>
+        <div class="no">04</div>
+      </div>
+      <div>
+        <h3>挂名学术：署名变成人情与资源</h3>
+        <p class="manifest">沾光式挂名（挂知名学者、领导）、送礼式挂名、交易式挂名。署名不再对应实际贡献，而对应资源与关系。</p>
+        <div class="evi">
+          据《半月谈》报道，多所高校在论文学术不端自查中同步清理“挂名现象”，提出“彻底清理存量、坚决遏制增量”；评论指出，挂名论文与“出租品牌”同理，是把严肃学术当名利场。
+          <span class="src">半月谈报道，中工网 2023-08-24 评论转述 · <a href="https://www.workercn.cn/c/2023-08-24/7957345.shtml" target="_blank" rel="noopener">原文</a>；中国青年报 2023-06-14 评论 · <a href="https://m.thepaper.cn/newsDetail_forward_23475263" target="_blank" rel="noopener">转载</a></span>
+        </div>
+        <p class="fix"><span>治理</span>科技部 2023 年 4 月印发通知，开展论文学术不端自查和挂名现象清理；基金委通报中多起案件涉及“未经同意使用他人署名”。</p>
+      </div>
+    </article>
+
+    <article class="pcard t4">
+      <div class="meta">
+        <span class="stage-tag">评审与评价</span>
+        <div class="no">05</div>
+      </div>
+      <div>
+        <h3>“唯论文”与“帽子”深度捆绑</h3>
+        <p class="manifest">人才称号与薪酬、职称、科研资源配置挂钩，青年科研人员在黄金期疲于奔“帽”，一顶顶“帽子”成为头上的“紧箍”。</p>
+        <div class="evi">
+          中国新闻网 2026 年 5 月的调查报道中，北方一家科研院所的专家直言：能否获得“优青”“杰青”等称号，与薪酬待遇、职称、资源配置深度捆绑；另一篇报道把现象概括为“评来评去的帽子工程、报来报去的格子工程、请来请去的面子工程”。
+          <span class="src">中国新闻网 2026-05-08 · <a href="http://www.chinanews.com.cn/m/ll/2026/05-08/10617394.shtml" target="_blank" rel="noopener">原文</a>；2024-12-05 · <a href="http://m.chinanews.com/wap/detail/chs/zw/10330813.shtml" target="_blank" rel="noopener">原文</a></span>
+        </div>
+        <p class="fix"><span>治理</span>“破四唯”“破五唯”系列文件；2025 年 11 月教育部等六部门印发加强高校青年教师队伍建设的指导意见。</p>
+      </div>
+    </article>
+
+    <article class="pcard t4">
+      <div class="meta">
+        <span class="stage-tag">评审与评价</span>
+        <div class="no">06</div>
+      </div>
+      <div>
+        <h3>表格与材料：科研人员困在流程里</h3>
+        <p class="manifest">一年填报上百张表；项目申报要先“求人”；“三年一考核”的短周期与基础研究的长周期不匹配。</p>
+        <div class="evi">
+          中国新闻网报道，有科研人员“一年填上百张表”，考核周期短、材料重复报送，占用了本应用于研究的时间；报道同时提到，部分单位执行“三年一考核”，基础研究难以在周期内出成果。
+          <span class="src">中国新闻网 2026-05-08《一年填上百张表？部分科研人员仍困在表格里》 · <a href="http://www.chinanews.com.cn/m/ll/2026/05-08/10617394.shtml" target="_blank" rel="noopener">原文</a></span>
+        </div>
+        <p class="fix"><span>治理</span>科研人员减负专项行动，减少报表、简化流程，推行“一表通办”。</p>
+      </div>
+    </article>
+
+    <article class="pcard t5">
+      <div class="meta">
+        <span class="stage-tag">人才与培养</span>
+        <div class="no">07</div>
+      </div>
+      <div>
+        <h3>“非升即走”：聘期考核压到青年学者身上</h3>
+        <p class="manifest">聘期内须完成若干篇核心期刊论文与国家级项目，否则解聘或转岗；结果是大家转向“短、平、快”选题，不愿坐冷板凳。</p>
+        <div class="evi">
+          中国青年报 2025 年 8 月报道了一位人文社科学者的处境：聘期要求 3 年发表 3 篇核心期刊论文，5 年间每年产出三四篇却多被“默拒”，只能不断调整研究方向去迎合期刊偏好；同篇报道提到，为完成考核，研究者倾向选择“短、平、快”的题目，不愿做耗时长的基础理论。
+          <span class="src">中国青年报 2025-08-13 · <a href="https://zqb.cyol.com/pc/attachment/202508/13/fbe46324-ba56-47a0-952b-4da2939621c0.pdf" target="_blank" rel="noopener">原文</a>；中国青年网 2024-04-15 · <a href="http://t.m.youth.cn/transfer/index/url/df.youth.cn/dfzl/202404/t20240415_15196245.htm" target="_blank" rel="noopener">原文</a></span>
+        </div>
+        <p class="fix"><span>治理</span>2025 年 11 月，教育部等六部门《关于加强新时代高校青年教师队伍建设的指导意见》提出完善聘期考核、加强长周期支持。</p>
+      </div>
+    </article>
+
+    <article class="pcard t5">
+      <div class="meta">
+        <span class="stage-tag">人才与培养</span>
+        <div class="no">08</div>
+      </div>
+      <div>
+        <h3>导师权力与培养环节失守</h3>
+        <p class="manifest">导师掌握毕业、署名、资源与推荐，个别导师敷衍教学、自身学术不端，甚至把学生当作廉价劳动力；培养环节的审核随之失效。</p>
+        <div class="evi">
+          教育部 2019 年公开曝光的典型案例中，南京大学教师梁莹因敷衍教学、研究生期间抄袭并重复发表多篇论文、职称申报弄虚作假，被给予党内严重警告、行政记过、<b>取消研究生导师资格</b>并调离教学科研岗位。2025 年 8 月，董某莹成绩单造假、学位论文抄袭事件中，<b>5 家机构 19 人被问责</b>，暴露出从招生、培养到论文审核的多环节失守。
+          <span class="src">教育部 2019-04-03 · <a href="http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/201904/t20190403_376596.html" target="_blank" rel="noopener">通报</a>；央广网 2025-08-15 · <a href="https://news.cnr.cn/native/gd/kx/20250815/t20250815_527320410.shtml" target="_blank" rel="noopener">报道</a></span>
+        </div>
+        <p class="fix"><span>治理</span>师德失范曝光制度、导师第一责任人制度，培养单位对学位论文质量承担主体责任。</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== 判断 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>三、三条判断</h2>
+      <span class="en">TAKEAWAYS</span>
+    </div>
+    <div class="judge">
+      <div>
+        <h3>多数问题由考核方式催生</h3>
+        <p>论文工厂、挂名、伪研究、短平快选题，指向同一个源头：数量化的考核与资源分配。只要“发多少篇”直接决定职称、经费和去留，代写与挂名就有稳定需求。查处能提高成本，但改不动需求。</p>
+      </div>
+      <div>
+        <h3>治理正在从“查人”转向“改机制”</h3>
+        <p>审计公开验收数据、部令把代写代投写进违规情形、六部门文件调整青年教师考核，动作都落在机制上。判断一轮改革是否有效，看的是考核指标有没有真的换掉，而不是又发了几个文件。</p>
+      </div>
+      <div>
+        <h3>最脆弱的是链条末端的人</h3>
+        <p>青年教师和研究生处在资源与权力双重弱势：前者被聘期考核追着走，后者被导师的评价权约束。八类问题里，这两处的改善最慢，也最需要可用的申诉与保护渠道，而不只是事后追责。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 来源 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>四、原始出处</h2>
+      <span class="en">SOURCES</span>
+    </div>
+    <p class="note">全部为官媒报道、审计报告与部门公开文件，可逐条核对。</p>
+    <div class="sources">
+      <p>新华网 · 谁在助长“伪研究”：<a href="https://app.xinhuanet.com/news/article.html?articleId=b2e04bc01b2ee9a70ca093014ab55dc5" target="_blank" rel="noopener">xinhuanet.com</a></p>
+      <p>新华网 · 揭秘地下“论文工厂”：<a href="http://www.news.cn/2022-01/11/c_1128252814.htm" target="_blank" rel="noopener">news.cn</a></p>
+      <p>新华网 · “熟蛋孵小鸡”牵出论文工厂产业链：<a href="http://www.xinhuanet.com/local/2021-04/29/c_1127390985.htm" target="_blank" rel="noopener">xinhuanet.com</a></p>
+      <p>央视网 · 曝光论文“黑工厂”：<a href="https://news.cctv.cn/2025/10/13/ARTI6ZcH6rhMDoBZ6mX6dpDn251013.shtml" target="_blank" rel="noopener">cctv.cn</a></p>
+      <p>央视网 · 记者卧底论文“工厂”：<a href="https://news.cctv.com/2025/10/15/ARTI0ECEQ3YbFFmloMQPkT4v251015.shtml" target="_blank" rel="noopener">cctv.com</a></p>
+      <p>中国新闻网 · 一年填上百张表：<a href="http://www.chinanews.com.cn/m/ll/2026/05-08/10617394.shtml" target="_blank" rel="noopener">chinanews.com.cn</a></p>
+      <p>中国新闻网 · 为科研人员减负：<a href="http://m.chinanews.com/wap/detail/chs/zw/10330813.shtml" target="_blank" rel="noopener">chinanews.com</a></p>
+      <p>中国青年报 · 人文社科青年学者的论文考核困局：<a href="https://zqb.cyol.com/pc/attachment/202508/13/fbe46324-ba56-47a0-952b-4da2939621c0.pdf" target="_blank" rel="noopener">cyol.com</a></p>
+      <p>中国青年网 · “非升即走”如何防止走样：<a href="http://t.m.youth.cn/transfer/index/url/df.youth.cn/dfzl/202404/t20240415_15196245.htm" target="_blank" rel="noopener">youth.cn</a></p>
+      <p>中国人大网 · 2022 年度中央预算执行审计工作报告：<a href="http://www.npc.gov.cn/c2/c30834/202306/t20230628_430337.html" target="_blank" rel="noopener">npc.gov.cn</a></p>
+      <p>教育部 · 公开曝光违反教师职业行为十项准则典型案例：<a href="http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/201904/t20190403_376596.html" target="_blank" rel="noopener">moe.gov.cn</a></p>
+      <p>央广网 · 董某莹肖某事件问责：<a href="https://news.cnr.cn/native/gd/kx/20250815/t20250815_527320410.shtml" target="_blank" rel="noopener">cnr.cn</a></p>
+    </div>
+    <footer>
+      <span>整理截至 2026 年 12 月，仅采用可公开核对的官媒报道与部门文件。</span>
+      <span>8 类问题 · 5 个环节</span>
+    </footer>
+  </section>
+</div>
+</body>
+</html>
