@@ -59,17 +59,21 @@
   .comp-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--ink-3);margin-bottom:9px;}
   .comp-head strong{color:var(--ink);font-size:13px;font-weight:600;}
   .bar{display:flex;height:34px;width:100%;border:1px solid var(--ink);}
-  .bar span{
+  .bar > span{
     display:flex;align-items:center;justify-content:center;
     font-size:12px;color:#F1F2EC;letter-spacing:.04em;
     border-right:1px solid var(--paper);
+    flex:var(--count) 1 0;min-width:0;
     overflow:hidden;white-space:nowrap;
   }
-  .bar span:last-child{border-right:0;}
-  .b1{background:var(--blue);flex:0 0 33.34%;}
-  .b2{background:var(--green);flex:0 0 6.66%;}
-  .b3{background:var(--red);flex:0 0 40%;}
-  .b4{background:var(--brown);flex:0 0 20%;}
+  .bar > span:last-child{border-right:0;}
+  .bar > span[hidden]{display:none;}
+  .bar-count{display:none;}
+  .edit-link{color:inherit;text-underline-offset:3px;}
+  .b1{background:var(--blue);}
+  .b2{background:var(--green);}
+  .b3{background:var(--red);}
+  .b4{background:var(--brown);}
   .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:11px;font-size:12.5px;color:var(--ink-2);}
   .legend i{width:9px;height:9px;display:inline-block;margin-right:7px;vertical-align:1px;}
 
@@ -168,6 +172,10 @@
     .layer:nth-child(2){border-right:0;}
     .layer:nth-child(1),.layer:nth-child(2){border-bottom:1px solid var(--line);}
     .judge{grid-template-columns:1fr;}
+    .bar{height:30px;}
+    .bar > span{font-size:12px;letter-spacing:0;font-variant-numeric:tabular-nums;}
+    .bar-name{display:none;}
+    .bar-count{display:inline;}
   }
   @media (max-width:640px){
     .wrap{padding:0 16px 54px;}
@@ -182,9 +190,6 @@
     .tl-axis::before{display:none;}
     .tl-dot{width:9px;height:9px;margin:0;}
     .tl-body{padding-left:0;}
-    .bar{height:30px;}
-    .bar span{font-size:10.5px;letter-spacing:0;}
-    .bar .b2{font-size:0;}
     .sec-head .en{display:none;}
 
     /* 清单表在窄屏改为卡片式 */
@@ -244,17 +249,17 @@
         <strong>文件构成</strong>
         <span>按制度功能分类，单位：件</span>
       </div>
-      <div class="bar" role="img" aria-label="文件构成：战略纲领5件、法律1件、诚信专门制度6件、伦理与评价3件">
-        <span class="b1">战略纲领 5</span>
-        <span class="b2">法律 1</span>
-        <span class="b3">诚信专门制度 6</span>
-        <span class="b4">伦理与评价 3</span>
+      <div class="bar" role="img" aria-label="文件构成：战略纲领5件、法律层1件、诚信专门制度6件、伦理与评价3件">
+        <span class="b1" style="--count:5"><span class="bar-name">战略纲领 5</span><span class="bar-count">5</span></span>
+        <span class="b2" style="--count:1"><span class="bar-name">法律层 1</span><span class="bar-count">1</span></span>
+        <span class="b3" style="--count:6"><span class="bar-name">诚信专门制度 6</span><span class="bar-count">6</span></span>
+        <span class="b4" style="--count:3"><span class="bar-name">伦理与评价 3</span><span class="bar-count">3</span></span>
       </div>
       <div class="legend">
-        <span><i style="background:var(--blue)"></i>战略纲领层</span>
-        <span><i style="background:var(--green)"></i>法律层</span>
-        <span><i style="background:var(--red)"></i>科研诚信专门制度</span>
-        <span><i style="background:var(--brown)"></i>科技伦理与评价改革</span>
+        <span><i style="background:var(--blue)"></i>战略纲领层 <span class="legend-count">5 件</span></span>
+        <span><i style="background:var(--green)"></i>法律层 <span class="legend-count">1 件</span></span>
+        <span><i style="background:var(--red)"></i>科研诚信专门制度 <span class="legend-count">6 件</span></span>
+        <span><i style="background:var(--brown)"></i>科技伦理与评价改革 <span class="legend-count">3 件</span></span>
       </div>
     </div>
   </header>
@@ -585,6 +590,7 @@
     <footer>
       <span>资料整理截至 2026 年 12 月，以公开发布的中央文件与部门规章为准。</span>
       <span>共 15 件 · 4 类</span>
+      <a class="edit-link" href="edit.html">内容编辑</a>
     </footer>
   </section>
 
