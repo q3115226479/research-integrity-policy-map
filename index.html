@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国家级科技强国与科研诚信文件图谱</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%239C2E22'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23F1F2EC' font-family='serif'%3E诚%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#16211E;
+    --ink-2:#3E4A46;
+    --ink-3:#6B7671;
+    --paper:#F1F2EC;
+    --paper-2:#E7E9E1;
+    --paper-3:#DDE0D6;
+    --line:#C6CABF;
+    --red:#9C2E22;
+    --blue:#1F3A5F;
+    --green:#2F5D50;
+    --brown:#7A6A4F;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    font-size:15px;
+    line-height:1.75;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px 72px;}
+  .serif{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;}
+
+  /* ---------- 顶部 ---------- */
+  .topline{height:5px;background:var(--red);}
+  header{padding:44px 0 30px;border-bottom:1px solid var(--line);}
+  .kicker{
+    font-size:12px;letter-spacing:.14em;color:var(--ink-3);
+    display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  }
+  .kicker .dot{width:5px;height:5px;background:var(--red);display:inline-block;border-radius:50%;}
+  h1{
+    font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+    font-size:clamp(28px,5vw,46px);
+    line-height:1.28;
+    font-weight:700;
+    letter-spacing:.01em;
+    margin:18px 0 14px;
+    max-width:15em;
+  }
+  h1 em{font-style:normal;color:var(--red);}
+  .lede{
+    max-width:44em;color:var(--ink-2);font-size:15.5px;margin:0;
+  }
+
+  /* ---------- 构成条 ---------- */
+  .composition{margin-top:34px;}
+  .comp-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--ink-3);margin-bottom:9px;}
+  .comp-head strong{color:var(--ink);font-size:13px;font-weight:600;}
+  .bar{display:flex;height:34px;width:100%;border:1px solid var(--ink);}
+  .bar span{
+    display:flex;align-items:center;justify-content:center;
+    font-size:12px;color:#F1F2EC;letter-spacing:.04em;
+    border-right:1px solid var(--paper);
+    overflow:hidden;white-space:nowrap;
+  }
+  .bar span:last-child{border-right:0;}
+  .b1{background:var(--blue);flex:0 0 33.34%;}
+  .b2{background:var(--green);flex:0 0 6.66%;}
+  .b3{background:var(--red);flex:0 0 40%;}
+  .b4{background:var(--brown);flex:0 0 20%;}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:11px;font-size:12.5px;color:var(--ink-2);}
+  .legend i{width:9px;height:9px;display:inline-block;margin-right:7px;vertical-align:1px;}
+
+  /* ---------- 通用区块 ---------- */
+  section{padding-top:54px;}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--ink);padding-bottom:9px;margin-bottom:26px;}
+  .sec-head h2{
+    font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+    font-size:21px;margin:0;font-weight:700;letter-spacing:.02em;
+  }
+  .sec-head .en{font-size:11.5px;color:var(--ink-3);letter-spacing:.08em;margin-left:auto;}
+  .note{font-size:12.5px;color:var(--ink-3);margin:-14px 0 22px;}
+
+  /* ---------- 四层结构 ---------- */
+  .layers{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--ink);}
+  .layer{padding:20px 16px 40px;border-right:1px solid var(--line);position:relative;background:var(--paper);}
+  .layer:last-child{border-right:0;}
+  .layer .tag{font-size:11.5px;letter-spacing:.1em;color:#F1F2EC;display:inline-block;padding:2px 8px;margin-bottom:12px;}
+  .layer h3{font-size:16.5px;margin:0 0 8px;font-weight:700;font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;}
+  .layer p{margin:0;font-size:12.8px;line-height:1.7;color:var(--ink-2);}
+  .layer .count{position:absolute;right:12px;bottom:4px;font-family:"Source Han Serif SC",serif;font-size:26px;color:#D2D7C9;line-height:1;}
+  .l1 .tag{background:var(--blue);} .l2 .tag{background:var(--green);}
+  .l3 .tag{background:var(--red);} .l4 .tag{background:var(--brown);}
+
+  /* ---------- 时间轴 ---------- */
+  .timeline{position:relative;}
+  .tl-row{display:grid;grid-template-columns:82px 26px 1fr;column-gap:0;padding-bottom:26px;}
+  .tl-time{
+    font-family:"Source Han Serif SC",serif;font-size:14px;color:var(--ink);
+    text-align:right;padding-right:14px;padding-top:1px;letter-spacing:.02em;
+  }
+  .tl-axis{position:relative;display:flex;justify-content:center;}
+  .tl-axis::before{
+    content:"";position:absolute;top:0;bottom:-26px;left:calc(50% - 0.5px);
+    width:1px;background:var(--line);
+  }
+  .tl-row:last-child .tl-axis::before{bottom:0;}
+  .tl-dot{
+    display:block;
+    width:9px;height:9px;border-radius:50%;background:var(--paper);
+    border:2px solid var(--ink);margin-top:5px;position:relative;z-index:1;flex:0 0 auto;
+  }
+  .tl-dot.s{background:var(--blue);border-color:var(--blue);}
+  .tl-dot.l{background:var(--green);border-color:var(--green);}
+  .tl-dot.c{background:var(--red);border-color:var(--red);}
+  .tl-dot.e{background:var(--brown);border-color:var(--brown);}
+  .tl-body{padding-left:16px;}
+  .tl-body h4{margin:0 0 4px;font-size:15px;font-weight:700;line-height:1.55;}
+  .tl-body p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.72;}
+
+  /* ---------- 清单表 ---------- */
+  .group{margin-bottom:34px;}
+  .group-title{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:14px;font-weight:700;}
+  .group-title i{width:6px;height:16px;display:inline-block;}
+  .g1 i{background:var(--blue);} .g2 i{background:var(--green);}
+  .g3 i{background:var(--red);} .g4 i{background:var(--brown);}
+  .group-title span{font-weight:400;color:var(--ink-3);font-size:12px;margin-left:auto;letter-spacing:.03em;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--ink);}
+  table{width:100%;min-width:660px;border-collapse:collapse;table-layout:fixed;}
+  th{
+    text-align:left;font-size:11.5px;font-weight:600;color:var(--ink-3);
+    letter-spacing:.06em;padding:9px 10px;border-bottom:1px solid var(--line);
+    background:var(--paper);
+  }
+  td{
+    font-size:13px;padding:12px 10px;border-bottom:1px solid var(--line);
+    vertical-align:top;line-height:1.65;
+  }
+  td.name{font-weight:600;}
+  td.name .docno{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3);margin-top:2px;letter-spacing:.02em;}
+  tbody tr:nth-child(even){background:rgba(221,224,214,.28);}
+  td.year{font-family:"Source Han Serif SC",serif;white-space:nowrap;}
+  .tag-now{
+    display:inline-block;font-size:10.5px;color:#F1F2EC;background:var(--red);
+    padding:0 5px;margin-left:6px;vertical-align:1px;letter-spacing:.04em;
+  }
+
+  /* ---------- 判断 ---------- */
+  .judge{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .judge > div{background:var(--paper);padding:20px 18px;}
+  .judge h3{
+    font-family:"Source Han Serif SC",serif;font-size:16px;margin:0 0 9px;font-weight:700;
+    padding-bottom:7px;border-bottom:1px solid var(--line);
+  }
+  .judge p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.8;}
+
+  /* ---------- 来源 ---------- */
+  .sources{font-size:12px;color:var(--ink-3);line-height:1.9;}
+  .sources a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);word-break:break-all;}
+  .sources a:hover{color:var(--red);border-color:var(--red);}
+  footer{margin-top:46px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:820px){
+    .layers{grid-template-columns:repeat(2,1fr);}
+    .layer:nth-child(2){border-right:0;}
+    .layer:nth-child(1),.layer:nth-child(2){border-bottom:1px solid var(--line);}
+    .judge{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px 54px;}
+    header{padding:32px 0 24px;}
+    .layers{grid-template-columns:1fr;}
+    .layer{border-right:0 !important;border-bottom:1px solid var(--line);}
+    .layer:last-child{border-bottom:0;}
+    .tl-row{grid-template-columns:1fr;padding-bottom:20px;border-left:1px solid var(--line);padding-left:16px;position:relative;}
+    .tl-row:last-child{border-left:1px solid transparent;}
+    .tl-time{text-align:left;padding:0;font-size:13px;color:var(--ink-3);margin-bottom:2px;}
+    .tl-axis{position:absolute;left:-5px;top:6px;display:block;}
+    .tl-axis::before{display:none;}
+    .tl-dot{width:9px;height:9px;margin:0;}
+    .tl-body{padding-left:0;}
+    .bar{height:30px;}
+    .bar span{font-size:10.5px;letter-spacing:0;}
+    .bar .b2{font-size:0;}
+    .sec-head .en{display:none;}
+
+    /* 清单表在窄屏改为卡片式 */
+    .table-scroll{overflow-x:visible;border-top:0;}
+    table{min-width:0;display:block;table-layout:auto;}
+    thead{display:none;}
+    tbody{display:block;}
+    tbody tr{
+      display:block;padding:14px 15px;margin-bottom:12px;
+      border:1px solid var(--line);border-left:3px solid var(--ink);
+      background:var(--paper) !important;
+    }
+    tbody tr:nth-child(even){background:var(--paper) !important;}
+    td{display:block;border:0;padding:0;font-size:13.5px;line-height:1.7;}
+    td.name{font-size:15px;line-height:1.6;margin-bottom:8px;}
+    td.name .docno{margin-top:4px;font-size:11.5px;}
+    td:nth-child(2),td:nth-child(3){
+      display:inline-block;font-size:12px;color:var(--ink-3);
+      margin:0 14px 6px 0;vertical-align:top;
+    }
+    td.year{white-space:normal;}
+    td:nth-child(2)::before{content:"发文机关：";}
+    td:nth-child(3)::before{content:"时间：";}
+    td:nth-child(4){
+      border-top:1px dashed var(--line);padding-top:9px;margin-top:4px;
+      color:var(--ink-2);
+    }
+    .g1 tbody tr{border-left-color:var(--blue);}
+    .g2 tbody tr{border-left-color:var(--green);}
+    .g3 tbody tr{border-left-color:var(--red);}
+    .g4 tbody tr{border-left-color:var(--brown);}
+    .group{margin-bottom:26px;}
+    .sources{font-size:12.5px;}
+    .sources a{display:inline-block;padding:2px 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+  }
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">
+      <span class="dot"></span>
+      <span>国家级政策文件梳理</span>
+      <span>截至 2026 年 12 月</span>
+      <span>共 15 件</span>
+    </div>
+    <h1>科技强国与科研诚信：<br><em>国家层面制度的四条线</em></h1>
+    <p class="lede">建设科技强国是目标，科研诚信是这条路上的约束条件。2016 年以来，国家层面沿“战略纲领—法律—诚信专门制度—伦理与评价”四条线层层落子；2026 年 3 月施行的科学技术部令第 24 号，是这条线索上最新的一个制度拐点。</p>
+
+    <div class="composition">
+      <div class="comp-head">
+        <strong>文件构成</strong>
+        <span>按制度功能分类，单位：件</span>
+      </div>
+      <div class="bar" role="img" aria-label="文件构成：战略纲领5件、法律1件、诚信专门制度6件、伦理与评价3件">
+        <span class="b1">战略纲领 5</span>
+        <span class="b2">法律 1</span>
+        <span class="b3">诚信专门制度 6</span>
+        <span class="b4">伦理与评价 3</span>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--blue)"></i>战略纲领层</span>
+        <span><i style="background:var(--green)"></i>法律层</span>
+        <span><i style="background:var(--red)"></i>科研诚信专门制度</span>
+        <span><i style="background:var(--brown)"></i>科技伦理与评价改革</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 四层结构 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>一、制度体系怎么搭</h2>
+      <span class="en">FOUR LAYERS</span>
+    </div>
+    <p class="note">四层不是并列关系：上层定目标，下层定行为边界与处理尺度。</p>
+    <div class="layers">
+      <div class="layer l1">
+        <span class="tag">战略纲领</span>
+        <h3>定目标与时间表</h3>
+        <p>纲要、党代会报告、五年规划，明确 2035 年建成科技强国、2050 年建成世界科技创新强国。</p>
+        <span class="count">05</span>
+      </div>
+      <div class="layer l2">
+        <span class="tag">法律</span>
+        <h3>给制度找上位法</h3>
+        <p>《科学技术进步法》2021 年修订，把科研诚信、禁止学术不端写入法律条文。</p>
+        <span class="count">01</span>
+      </div>
+      <div class="layer l3">
+        <span class="tag">诚信专门制度</span>
+        <h3>定行为与处理尺度</h3>
+        <p>从“若干意见”到“调查处理规则”再到“部令”，明确哪些算失信、由谁查、怎么罚、罚多久。</p>
+        <span class="count">06</span>
+      </div>
+      <div class="layer l4">
+        <span class="tag">伦理与评价</span>
+        <h3>管前置审查与导向</h3>
+        <p>科技伦理治理与审查，加上破除“唯论文”的评价改革，构成诚信之外的两道闸门。</p>
+        <span class="count">03</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 时间轴 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>二、十年关键节点</h2>
+      <span class="en">2016 — 2026</span>
+    </div>
+    <p class="note">节点颜色对应上图的四层。</p>
+    <div class="timeline">
+
+      <div class="tl-row s">
+        <div class="tl-time">2016.05</div>
+        <div class="tl-axis"><span class="tl-dot s"></span></div>
+        <div class="tl-body">
+          <h4>《国家创新驱动发展战略纲要》</h4>
+          <p>中共中央、国务院印发。首次以纲要形式提出“三步走”：2020 年进入创新型国家行列、2030 年跻身创新型国家前列、2050 年建成世界科技创新强国。</p>
+        </div>
+      </div>
+
+      <div class="tl-row c">
+        <div class="tl-time">2018.05</div>
+        <div class="tl-axis"><span class="tl-dot c"></span></div>
+        <div class="tl-body">
+          <h4>《关于进一步加强科研诚信建设的若干意见》</h4>
+          <p>中办、国办印发。第一个国家层面的科研诚信统领性文件，确立教育引导、制度规范、监督约束、惩处警示的整体框架。</p>
+        </div>
+      </div>
+
+      <div class="tl-row c">
+        <div class="tl-time">2019.06 — 09</div>
+        <div class="tl-axis"><span class="tl-dot c"></span></div>
+        <div class="tl-body">
+          <h4>学风建设意见与首部调查处理规则</h4>
+          <p>6 月，中办、国办印发《关于进一步弘扬科学家精神加强作风和学风建设的意见》；9 月，科技部等 20 部门印发《科研诚信案件调查处理规则（试行）》，第一次统一全国调查程序与处理尺度。</p>
+        </div>
+      </div>
+
+      <div class="tl-row l">
+        <div class="tl-time">2021.12</div>
+        <div class="tl-axis"><span class="tl-dot l"></span></div>
+        <div class="tl-body">
+          <h4>《科学技术进步法》修订通过</h4>
+          <p>2022 年 1 月 1 日施行。以科技领域基础性法律的形式确认科研诚信制度，明确禁止学术不端，为此后的部门规章提供上位法依据。</p>
+        </div>
+      </div>
+
+      <div class="tl-row e">
+        <div class="tl-time">2022.03</div>
+        <div class="tl-axis"><span class="tl-dot e"></span></div>
+        <div class="tl-body">
+          <h4>《关于加强科技伦理治理的意见》</h4>
+          <p>中办、国办印发。我国首个国家层面科技伦理治理指导性文件，把伦理审查前移到研究开始之前。</p>
+        </div>
+      </div>
+
+      <div class="tl-row c">
+        <div class="tl-time">2022.08</div>
+        <div class="tl-axis"><span class="tl-dot c"></span></div>
+        <div class="tl-body">
+          <h4>《科研失信行为调查处理规则》</h4>
+          <p>科技部等 22 部门印发，取代 2019 年试行规则。列明 9 类科研失信行为，处理措施与期限量化，并统一记入科研诚信严重失信行为数据库。</p>
+        </div>
+      </div>
+
+      <div class="tl-row c">
+        <div class="tl-time">2023.12</div>
+        <div class="tl-axis"><span class="tl-dot c"></span></div>
+        <div class="tl-body">
+          <h4>《负责任研究行为规范指引（2023）》</h4>
+          <p>科技部监督司发布，共 11 个部分，覆盖选题、数据、署名、发表、同行评议等全流程，是给科研人员的操作型行为手册。</p>
+        </div>
+      </div>
+
+      <div class="tl-row s">
+        <div class="tl-time">2024.07</div>
+        <div class="tl-axis"><span class="tl-dot s"></span></div>
+        <div class="tl-body">
+          <h4>二十届三中全会《决定》</h4>
+          <p>提出深化科技体制改革，健全新型举国体制，提升国家创新体系整体效能，教育科技人才一体推进。</p>
+        </div>
+      </div>
+
+      <div class="tl-row s">
+        <div class="tl-time">2025.10</div>
+        <div class="tl-axis"><span class="tl-dot s"></span></div>
+        <div class="tl-body">
+          <h4>“十五五”规划建议</h4>
+          <p>党的二十届四中全会通过。明确“十五五”是科技强国建设的关键攻坚期，强调原始创新与关键核心技术攻关。</p>
+        </div>
+      </div>
+
+      <div class="tl-row c">
+        <div class="tl-time">2026.02</div>
+        <div class="tl-axis"><span class="tl-dot c"></span></div>
+        <div class="tl-body">
+          <h4>科学技术部令第 24 号</h4>
+          <p>《科学技术活动违规行为调查处理规定》，3 月 20 日施行，同时废止 19 号令。把监管对象从“科研人员”扩展到五类主体，并首次把“滥用人工智能编造资料、成果”列为违规情形。</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== 清单 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>三、文件清单</h2>
+      <span class="en">CHECKLIST</span>
+    </div>
+    <p class="note">按四层分组。发文时间以公开发布或印发时间为准。</p>
+
+    <div class="group g1">
+      <div class="group-title"><i></i>战略纲领层<span>5 件</span></div>
+      <div class="table-scroll">
+        <table>
+          <colgroup><col style="width:33%"><col style="width:21%"><col style="width:13%"><col style="width:33%"></colgroup>
+          <thead><tr><th>文件名称</th><th>发文机关</th><th>时间</th><th>定位与要点</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="name">国家创新驱动发展战略纲要</td>
+              <td>中共中央、国务院</td>
+              <td class="year">2016.05</td>
+              <td>首个以纲要形式锁定科技强国时间表的文件，“三步走”目标的源头。</td>
+            </tr>
+            <tr>
+              <td class="name">党的二十大报告</td>
+              <td>中国共产党全国代表大会</td>
+              <td class="year">2022.10</td>
+              <td>把教育、科技、人才单列统筹部署，明确 2035 年建成科技强国。</td>
+            </tr>
+            <tr>
+              <td class="name">中共中央关于进一步全面深化改革、推进中国式现代化的决定</td>
+              <td>中共中央（二十届三中全会）</td>
+              <td class="year">2024.07</td>
+              <td>专章部署深化科技体制改革，健全新型举国体制。</td>
+            </tr>
+            <tr>
+              <td class="name">中共中央关于制定国民经济和社会发展第十五个五年规划的建议</td>
+              <td>中共中央（二十届四中全会）</td>
+              <td class="year">2025.10</td>
+              <td>把“十五五”定位为科技强国建设关键攻坚期，部署原始创新与关键核心技术攻关。</td>
+            </tr>
+            <tr>
+              <td class="name">国民经济和社会发展第十五个五年规划纲要</td>
+              <td>全国人民代表大会</td>
+              <td class="year">2026.03</td>
+              <td>设“科技自立自强水平大幅提高”目标，研发经费投入年均增长 7% 以上。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="group g2">
+      <div class="group-title"><i></i>法律层<span>1 件</span></div>
+      <div class="table-scroll">
+        <table>
+          <colgroup><col style="width:33%"><col style="width:21%"><col style="width:13%"><col style="width:33%"></colgroup>
+          <thead><tr><th>文件名称</th><th>发文机关</th><th>时间</th><th>定位与要点</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="name">中华人民共和国科学技术进步法<span class="docno">主席令第一〇三号</span></td>
+              <td>全国人大常委会</td>
+              <td class="year">2021.12<br>（2022.01 施行）</td>
+              <td>科技领域基础性法律。设科学技术人员专章，明确科研诚信要求、禁止学术不端，是全部诚信规章的上位法依据。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="group g3">
+      <div class="group-title"><i></i>科研诚信专门制度<span>6 件</span></div>
+      <div class="table-scroll">
+        <table>
+          <colgroup><col style="width:33%"><col style="width:21%"><col style="width:13%"><col style="width:33%"></colgroup>
+          <thead><tr><th>文件名称</th><th>发文机关</th><th>时间</th><th>定位与要点</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="name">关于进一步加强科研诚信建设的若干意见</td>
+              <td>中办、国办</td>
+              <td class="year">2018.05</td>
+              <td>国家层面科研诚信的统领性文件，确立教育、制度、监督、惩处四位一体框架。</td>
+            </tr>
+            <tr>
+              <td class="name">关于进一步弘扬科学家精神加强作风和学风建设的意见<span class="docno">中办发〔2019〕35 号</span></td>
+              <td>中办、国办</td>
+              <td class="year">2019.06</td>
+              <td>从精神引领和学风养成一端治理，与惩戒端形成互补。</td>
+            </tr>
+            <tr>
+              <td class="name">科研诚信案件调查处理规则（试行）</td>
+              <td>科技部等 20 部门</td>
+              <td class="year">2019.09</td>
+              <td>首次统一全国的调查程序、认定标准与处理尺度，已由 2022 年规则取代。</td>
+            </tr>
+            <tr>
+              <td class="name">科研失信行为调查处理规则</td>
+              <td>科技部等 22 部门</td>
+              <td class="year">2022.08</td>
+              <td>现行科研失信处理的基本依据。列明 9 类失信行为，处理期限分级量化。</td>
+            </tr>
+            <tr>
+              <td class="name">负责任研究行为规范指引（2023）</td>
+              <td>科技部监督司</td>
+              <td class="year">2023.12</td>
+              <td>11 个部分的全流程行为手册，供科研单位参照使用，属指引而非处罚依据。</td>
+            </tr>
+            <tr>
+              <td class="name">科学技术活动违规行为调查处理规定<span class="docno">科学技术部令第 24 号</span><span class="tag-now">现行</span></td>
+              <td>科学技术部</td>
+              <td class="year">2026.02<br>（2026.03 施行）</td>
+              <td>目前效力最高的专门规章。覆盖受托机构、实施单位、科研人员、评审专家、第三方机构五类主体，新增“滥用人工智能编造资料成果”等情形，废止 19 号令。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="group g4">
+      <div class="group-title"><i></i>科技伦理与评价改革<span>3 件</span></div>
+      <div class="table-scroll">
+        <table>
+          <colgroup><col style="width:33%"><col style="width:21%"><col style="width:13%"><col style="width:33%"></colgroup>
+          <thead><tr><th>文件名称</th><th>发文机关</th><th>时间</th><th>定位与要点</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="name">关于加强科技伦理治理的意见</td>
+              <td>中办、国办</td>
+              <td class="year">2022.03</td>
+              <td>首个国家层面科技伦理治理指导性文件，确立伦理先行、依法依规等原则。</td>
+            </tr>
+            <tr>
+              <td class="name">科技伦理审查办法（试行）</td>
+              <td>科技部等 10 部门</td>
+              <td class="year">2023.10</td>
+              <td>把伦理审查落成可执行程序，明确审查主体、范围与流程。</td>
+            </tr>
+            <tr>
+              <td class="name">关于规范高等学校 SCI 论文相关指标使用 树立正确评价导向的若干意见 等两份文件</td>
+              <td>教育部、科技部等</td>
+              <td class="year">2020.02</td>
+              <td>破除“唯论文”导向，切断论文指标与资源配置、职称评定的直接挂钩，从评价端减少失信动机。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 判断 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>四、三条可以拿去用的判断</h2>
+      <span class="en">TAKEAWAYS</span>
+    </div>
+    <div class="judge">
+      <div>
+        <h3>效力层级在抬升</h3>
+        <p>路径很清楚：意见（政策号召）→ 规则（规范性文件）→ 部令（部门规章）。2026 年的 24 号令是第一次以部令形式系统规定违规情形与处理程序，可直接作为处理依据，稳定性强于此前的“意见”和“规则”。</p>
+      </div>
+      <div>
+        <h3>覆盖面在扩张</h3>
+        <p>早期聚焦论文造假、抄袭剽窃；2022 年扩到项目申报、评审请托、代写代投；2026 年进一步纳入第三方服务机构、评审专家，以及滥用人工智能生成资料和成果。做科研管理合规，按 24 号令的五类主体逐一对照最稳妥。</p>
+      </div>
+      <div>
+        <h3>诚信与伦理是两道闸</h3>
+        <p>诚信管“事后是否造假”，伦理管“事前是否该做”。涉及人、动物、数据和人工智能的研究，伦理审查是前置门槛，不能等出问题再按失信处理。写制度时两套流程要分开建。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 来源 ===== -->
+  <section>
+    <div class="sec-head">
+      <h2>五、原文出处</h2>
+      <span class="en">SOURCES</span>
+    </div>
+    <div class="sources">
+      <p>科学技术部 · 科学技术活动违规行为调查处理规定（部令第 24 号）：<a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/bmgz/202602/t20260211_195895.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>科学技术部 · 科研失信行为调查处理规则：<a href="https://most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2022/202209/t20220907_182313.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>科学技术部 · 关于进一步加强科研诚信建设的若干意见：<a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2018/201805/t20180531_139731.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>科学技术部 · 中华人民共和国科学技术进步法（2021 年修订）：<a href="https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>科学技术部 · 负责任研究行为规范指引（2023）：<a href="https://www.most.gov.cn/kjbgz/202312/t20231221_189240.html" target="_blank" rel="noopener">most.gov.cn</a></p>
+      <p>中国政府网 · 关于加强科技伦理治理的意见：<a href="https://www.gov.cn/zhengce/2022-03/20/content_5680105.htm" target="_blank" rel="noopener">gov.cn</a></p>
+      <p>中国政府网 · 关于进一步弘扬科学家精神加强作风和学风建设的意见：<a href="https://www.gov.cn/gongbao/content/2019/content_5404148.htm" target="_blank" rel="noopener">gov.cn</a></p>
+      <p>中国政府网 · 中共中央关于制定“十五五”规划的建议：<a href="https://www.gov.cn/zhengce/202510/content_7046050.htm" target="_blank" rel="noopener">gov.cn</a></p>
+      <p>中国人大网 · 第十五个五年规划纲要：<a href="http://www.npc.gov.cn/npc/c2/c30834/202603/t20260316_453274.html" target="_blank" rel="noopener">npc.gov.cn</a></p>
+    </div>
+    <footer>
+      <span>资料整理截至 2026 年 12 月，以公开发布的中央文件与部门规章为准。</span>
+      <span>共 15 件 · 4 类</span>
+    </footer>
+  </section>
+
+</div>
+</body>
+</html>
